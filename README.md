@@ -1,28 +1,40 @@
-# AI Demo
+# MarketPulse
 
-A demo repository for exploring and experimenting with Artificial Intelligence (AI) concepts.
+**AI-powered B2B Sales & Marketing Intelligence Platform** — a MERN-stack educational project for managing target accounts, contacts, leads, visitor engagement, buying intent, campaigns and sales performance.
 
-## About
+MarketPulse helps sales and marketing teams identify promising business accounts, understand engagement signals and prioritize follow-up.
 
-This repository is intended for demonstration and learning purposes. It provides a starting point for documenting AI-related experiments, examples, and future improvements.
+## Core modules
 
-## Goals
+- Authentication and role-based access (Admin, Sales Manager, Sales Representative, Marketing Manager)
+- Company and account management
+- Contact and lead management
+- Demonstration-site activity tracking
+- Backend buying-intent scoring
+- Marketing campaign management
+- Analytics dashboards
+- Tasks and realtime/persisted notifications
 
-- Explore foundational AI and machine learning concepts.
-- Experiment with ideas and small demonstrations.
-- Keep project setup and usage instructions documented as the repository evolves.
+AI account summaries, an AI sales assistant, natural-language search and AI campaign generation are planned as optional extensions after the core workflows.
 
-## Repository Status
+## Technology
 
-This is a demo project and may change as new examples or features are added.
+- **Frontend:** React, JavaScript, React Router, Tailwind CSS or Bootstrap
+- **Backend:** Node.js, Express.js, REST APIs, JWT, bcrypt, Mongoose
+- **Database:** MongoDB
+- **Realtime:** Socket.IO
 
-## Getting Started
+## Architecture and implementation
 
-Project-specific installation and run instructions will be added here once the implementation and technology stack are defined.
+See **[MarketPulse Architecture & Implementation Plan](docs/architecture/marketpulse-architecture.md)** for the high-level architecture diagram, data model, API boundaries, security considerations, business rules, implementation phases and testing strategy.
 
-## Contributing
+## Project status
 
-Suggestions and improvements are welcome. For substantial changes, create a separate branch and submit a pull request for review.
+This repository currently contains project planning documentation. The architecture document is a proposed implementation blueprint; it does not imply that the application modules have already been implemented.
+
+## Getting started
+
+Setup and run instructions will be added with the application source code. Do not commit real credentials or API keys; use environment variables and a safe `.env.example`.
 
 ## License
 
