@@ -26,7 +26,7 @@ AI account summaries, an AI sales assistant, natural-language search and AI camp
 
 ## Architecture and implementation
 
-See **[MarketPulse Architecture & Implementation Plan](docs/architecture/marketpulse-architecture.md)** for the high-level architecture diagram, data model, API boundaries, security considerations, business rules, implementation phases and testing strategy.
+See **[MarketPulse Architecture & Implementation Plan](docs/architecture/marketpulse-architecture.md)** for the high-level architecture diagram, data model, API boundaries, security considerations, business rules, implementation phases and testing strategy. See **[Detailed System Architecture](docs/architecture/detailed-system-architecture.md)** for component-level diagrams, request and event sequences, role access, data relationships, backend/frontend structure and the optional AI integration design.
 
 ## Project status
 
